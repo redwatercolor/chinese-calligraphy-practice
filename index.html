@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Chinese Calligraphy Practice</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Beautiful free calligraphy font -->
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>汉字书法练习</h1>
+      <p>Chinese Calligraphy Practice</p>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="charInput" placeholder="输入汉字 (e.g. 永)" maxlength="1" value="永" />
+      <button id="setCharBtn">设置 / Set</button>
+      <button id="clearBtn">清除 / Clear</button>
+      <button id="undoBtn">撤销 / Undo</button>
+    </div>
+
+    <div class="canvas-wrapper">
+      <!-- Guide character (faint) -->
+      <div id="guideChar" class="guide-char">永</div>
+      
+      <!-- Drawing canvas -->
+      <canvas id="canvas"></canvas>
+    </div>
+
+    <div class="tips">
+      <p>提示：用鼠标或手指在格子里练习笔画</p>
+      <p>Tip: Use mouse or finger to practice strokes inside the grid</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
